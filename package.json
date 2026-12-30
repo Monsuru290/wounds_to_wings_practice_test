@@ -1,0 +1,27 @@
+
+{
+  "name": "Utme_Wounds_to_Wings",
+  "version": "1.0.0",
+  "description": "A standard Node.js project configuration",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx serve -p 3000",
+    "dev": "nodemon index.js",
+    "test": "jest",
+    "build": "echo \"No build step configured\""
+  },
+  "keywords": ["Wounds to wings", "practice-exam", "quiz", "english"],
+  "author": "Oladepo Monsurudeen Ayinde",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
